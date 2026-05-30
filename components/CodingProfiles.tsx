@@ -6,50 +6,50 @@ const PROFILES = [
     platform: 'LeetCode',
     username: 'mayank_chaudharyy',
     link: 'https://leetcode.com/u/mayank_chaudharyy/',
-    logo: 'https://cdn.simpleicons.org/leetcode/FFA116',
-    darkLogo: 'https://cdn.simpleicons.org/leetcode/FFA116'
+    logo: '/leetcode.svg',
+    darkLogo: '/leetcode.svg'
   },
   {
     platform: 'GeeksforGeeks',
     username: 'mayankchaudhryy',
     link: 'https://www.geeksforgeeks.org/profile/mayankchaudhryy',
-    logo: 'https://cdn.simpleicons.org/geeksforgeeks/2F8D46',
-    darkLogo: 'https://cdn.simpleicons.org/geeksforgeeks/2F8D46'
+    logo: '/gfg.svg',
+    darkLogo: '/gfg.svg'
   },
   {
     platform: 'CodeChef',
     username: 'mayankchaudhry',
     link: 'https://www.codechef.com/users/mayankchaudhry',
-    logo: 'https://cdn.simpleicons.org/codechef/5B4638',
-    darkLogo: 'https://cdn.simpleicons.org/codechef/FFFFFF'
+    logo: '/codechef-light.svg',
+    darkLogo: '/codechef-dark.svg'
   },
   {
     platform: 'HackerRank',
     username: 'mayankchaudharyy',
     link: 'https://www.hackerrank.com/profile/mayankchaudharyy',
-    logo: 'https://cdn.simpleicons.org/hackerrank/00EA64',
-    darkLogo: 'https://cdn.simpleicons.org/hackerrank/00EA64'
+    logo: '/hackerrank.svg',
+    darkLogo: '/hackerrank.svg'
   },
   {
     platform: 'Codeforces',
     username: 'mynkchaudhary',
     link: 'https://codeforces.com/profile/mynkchaudhary',
-    logo: 'https://cdn.simpleicons.org/codeforces/1F8ACB',
-    darkLogo: 'https://cdn.simpleicons.org/codeforces/1F8ACB'
+    logo: '/codeforces.svg',
+    darkLogo: '/codeforces.svg'
   },
   {
     platform: 'LinkedIn',
     username: 'mayankchoudharyy',
     link: 'https://www.linkedin.com/in/mayankchoudharyy/',
-    logo: 'https://upload.wikimedia.org/wikipedia/commons/8/81/LinkedIn_icon.svg',
-    darkLogo: 'https://upload.wikimedia.org/wikipedia/commons/8/81/LinkedIn_icon.svg'
+    logo: '/linkedin.svg',
+    darkLogo: '/linkedin.svg'
   },
   {
     platform: 'GitHub',
     username: 'mayankchaudharyyy',
     link: 'https://github.com/mayankchaudharyyy',
-    logo: 'https://cdn.simpleicons.org/github/181717',
-    darkLogo: 'https://cdn.simpleicons.org/github/FFFFFF'
+    logo: '/github-light.svg',
+    darkLogo: '/github-dark.svg'
   }
 ];
 

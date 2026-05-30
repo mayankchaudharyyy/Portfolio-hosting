@@ -115,7 +115,7 @@ const Hero: React.FC = () => {
 
           <div className="relative w-32 h-32 md:w-40 md:h-40 rounded-3xl overflow-hidden border border-white/20 dark:border-white/10 shadow-2xl shadow-zinc-200/50 dark:shadow-black/50 transition-transform duration-500">
             <img
-              src="https://media.licdn.com/dms/image/v2/D5603AQEqd0HsFBNVFQ/profile-displayphoto-crop_800_800/B56Zd.MohtHoAQ-/0/1750168935386?e=1780531200&v=beta&t=Zzfh_G-cArVl7I2g4aU4dMzurvrd4mEC_pTEmn8fC9s"
+              src="/profile.jpg"
               alt="Mayank Choudhary"
               className="w-full h-full object-cover transition-transform duration-500 hover:scale-105"
             />

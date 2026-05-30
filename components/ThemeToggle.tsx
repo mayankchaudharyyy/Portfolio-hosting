@@ -3,10 +3,10 @@ import { Sun, Moon } from 'lucide-react';
 import { motion } from 'framer-motion';
 
 const ThemeToggle: React.FC = () => {
-  const [theme, setTheme] = useState<'light' | 'dark'>('light');
+  const [theme, setTheme] = useState<'light' | 'dark'>('dark');
 
   useEffect(() => {
-    let initialTheme: 'light' | 'dark' = 'light';
+    let initialTheme: 'light' | 'dark' = 'dark';
     try {
       const savedTheme = localStorage.getItem('theme') as 'light' | 'dark' | null;
       if (savedTheme) {
